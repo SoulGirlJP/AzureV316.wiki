@@ -15,6 +15,6 @@ AzureMS Content:
 
 If you have any questions about anything let me know i will be open to every dm's.
 
-Discord Server of AzureMS for the setup guide : https://discord.gg/7W82mj8
+Discord Server of AzureMS for the setup guide : https://discord.gg/ZbJ6wwH
 
 My Discord : SoulGirlJP#7859
