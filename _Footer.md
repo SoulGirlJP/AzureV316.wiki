@@ -1,0 +1,1 @@
+An **AzureMS** Project • [AzureMS Discord](https://discord.gg/ZbJ6wwH) • [Discord Bot Source Code Sample](https://github.com/Bratah123/MapleDiscBot) • [Azure-based DB API](https://github.com/TEAM-SPIRIT-Productions/Lazuli)
