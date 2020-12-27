@@ -1,3 +1,4 @@
+![Azure](https://cdn.discordapp.com/attachments/608382980196532296/789005277898080276/xmasmain.gif)
 ## Azure Wiki
   - [Wiki Home][home]
   - [Foreword by Founder][info]
