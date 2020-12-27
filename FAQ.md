@@ -9,8 +9,25 @@ Note: Azure v329 is being rewritten from scratch (at the time of writing), and i
 **A:** Java 8. Refer to the [README](https://github.com/SoulGirlJP/AzureV316) for more details.
 
 ---
+### Q: Do I need to set the encoding?
+**A:** Yes! Azure v316 uses **Windows-949** instead of Unicode.
+
+---
+### Q: Can I use Netbeans instead of IntelliJ for IDE?
+**A:** Unfortunately, no. At the time of writing, Netbeans has yet to provide support for Windows-949 encoding support.
+
+---
 ### Q: What's the difference between HeidiSQL and MySql Workbench? Which one should I use?
 **A:** It is entirely up to personal preference. There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, Dipi preferring Heidi and KOOKIIE preferring MySQL.
+
+---
+### Q: Where can I download a test client (with localhost) to use for testing?
+**A:** It used to be linked in the \#server-setup-guide section of the [AzureMS Discord](https://discord.gg/ZbJ6wwH)...  
+The link has gone missing at the time of writing. Perhaps it may return at a later date.  
+  
+---
+### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
+**A:** KMS clients require the locale to be in Korean. See [here](https://discord.com/channels/608382980183949439/608384884041580589/753463411211239585) for instructions.
 
 ---
 ### Q: How can I allow other people to connect to the server, if I use this source?
