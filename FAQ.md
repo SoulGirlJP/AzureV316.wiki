@@ -1,8 +1,12 @@
-# Common Questions
-  
+# Common Questions:
+
 ### Q: What's the difference between [this](https://github.com/SoulGirlJP/AzureV316) and [Azure v329](https://discord.gg/ZbJ6wwH)?
 **A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community). It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
 Note: Azure v329 is being rewritten from scratch (at the time of writing), and is not ready for play. The test server is merely for internal testing.  
+
+---
+### Q: Why is this different from the Azure v316 I see in YouTube videos?
+**A:** AzureMS has had many versions in the past, including the initial v316, the subsequent v329, the v337 development phase, as well as the (current) return to v329 (rewrite). This particular project is a snapshot of an early patch of the v316 version. That is why it may offer a different feature set from what you see on YouTube videos.
 
 ---
 ### Q: Which Java JDK version should I use?
@@ -18,7 +22,7 @@ Note: Azure v329 is being rewritten from scratch (at the time of writing), and i
 
 ---
 ### Q: What's the difference between HeidiSQL and MySql Workbench? Which one should I use?
-**A:** It is entirely up to personal preference. There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, Dipi preferring Heidi and KOOKIIE preferring MySQL.
+**A:** It is entirely up to personal preference. There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios) preferring MySQL.
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
@@ -30,6 +34,10 @@ The link has gone missing at the time of writing. Perhaps it may return at a lat
 **A:** KMS clients require the locale to be in Korean. See [here](https://discord.com/channels/608382980183949439/608384884041580589/753463411211239585) for instructions.
 
 ---
+### Q: Are there open source projects for Azure Discord Bots as well?
+**A:** As a matter of fact, yes! [Brandon](https://github.com/Bratah123) has made public the (JavaScript) [initial AzureMS bot](https://github.com/Bratah123/MapleDiscBot), and [KOOKIIE ](https://github.com/KOOKIIEStudios) has made a (Python) [API library](https://github.com/TEAM-SPIRIT-Productions/Lazuli) for querying AzureV316-based databases.
+
+---
 ### Q: How can I allow other people to connect to the server, if I use this source?
 **A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you. This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
 
@@ -39,5 +47,9 @@ The link has gone missing at the time of writing. Perhaps it may return at a lat
 
 ---
 ### Q: How can I enable multi-clienting?
-**A:** This open source project is mainly focused on server development. Client-related issues are beyond the scope of this project.
+**A:** This open source project is mainly focused on server development. Client-related issues are beyond the scope of this project.  
 
+---
+## AOB:
+Kindly forward and unanswered queries to the [issues](https://github.com/SoulGirlJP/AzureV316/issues) page.  
+If you'd like to chat with the developers, you may find us in the [AzureMS Discord](https://discord.gg/ZbJ6wwH)
