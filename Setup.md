@@ -1,16 +1,19 @@
 PLACEHOLDER PAGE
 ---
 
-# Tools Needed: (PLACEHOLDER SECTION)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  
-  - Git: *Version Control Software*
+# Tools Needed  
+
+Here is a list of tools required for the Azure v316 project.  
+*You may need to download them if you don't already have them installed*
+
+  - Git - *Version Control Software*
     - You can use the following command: `choco install git` if you are using [Chocolatey](https://chocolatey.org/install) to manage your software
     - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
-  - [GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/installing-github-desktop)/[Sourcetree](https://www.sourcetreeapp.com/)/[GitHub CLI](https://github.com/cli/cli) (**OPTIONAL**): *Git Desktop Client*
-  - [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html): *SDK for Development*
-  - [IntelliJ](https://www.jetbrains.com/idea/download): *Java IDE*
-  - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html): *Database Management and Administration*
-## Supported versions:
+  - [GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/installing-github-desktop)/[Sourcetree](https://www.sourcetreeapp.com/)/[GitHub CLI](https://github.com/cli/cli) (**OPTIONAL**) - *Git Desktop Client*
+  - [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) - *SDK for Development*
+  - [IntelliJ](https://www.jetbrains.com/idea/download) - *Java IDE*
+  - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html) - *Database Management and Administration*
+### Supported versions:
 |  | Target | Tested |
 | --- | --- | --- |
 | Java SDK Version | Java 8 Update 231 | Java 8 Update 261 |
