@@ -27,7 +27,7 @@ Here is a list of tools required for the Azure v316 project.
 
 ## 1. **Clone** or **Fork** this repository
 Here are 3 ways you can do this:
-#### GitHub Desktop Route (GUI)  
+#### Option 1: GitHub Desktop Route (GUI)  
   - Make sure you have GitHub Desktop installed
   - In the toolbar, click `File` -> `Clone repository...`
     - Alternatively use the keyboard shortcut **Ctrl+Shift+O**
@@ -35,7 +35,7 @@ Here are 3 ways you can do this:
   - Set the **Local path** as the folder where you want the bot source code to be stored
   - Click **Clone**
 
-#### Sourcetree Route (GUI)  
+#### Option 2: Sourcetree Route (GUI)  
   - Make sure you have Sourcetree installed
   - In the toolbar, click `File` -> `Clone/New...`
     - Alternatively use the keyboard shortcut **Ctrl+N**
@@ -43,7 +43,7 @@ Here are 3 ways you can do this:
   - In the **Destination Path** field, select the folder where you want the bot source code to be stored
   - Click **Clone**
 
-#### Command Line Route
+#### Option 3: Command Line Route
   - Make sure you have `Git` installed
     - You can use the following command: `choco install git` if you are using Chocolatey to manage your software
     - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
