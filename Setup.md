@@ -23,7 +23,7 @@ Here is a list of tools required for the Azure v316 project.
 ---
 
 # Setup Guide
-(please update with screenshots)
+(TODO: please add screenshots where possible)
 
 ## 1. **Clone** or **Fork** this repository
 Here are 3 ways you can do this:
@@ -60,8 +60,8 @@ Here are 3 ways you can do this:
 ## 3. Setup the DB administrion tool (i.e. HeidiSQL or MySQL Workbench)
   - Run either one of the SQL script files found in `AzureV316/sql/`
   - It should create a new schema named `kms_316`.
-
   - Note that this will cause errors if MySQL Workbench is running in safe mode. Follow the error message instructions to disable safe mode.
+
 ## 4. Turn **off** innodb strict mode.
   - This can be achieved by editing the `.ini` file in the install path of the DB management system, and requires a restart
 
