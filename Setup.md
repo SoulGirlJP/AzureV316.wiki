@@ -2,7 +2,22 @@ PLACEHOLDER PAGE
 ---
 
 # Tools Needed: (PLACEHOLDER SECTION)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  
+  - Git: *Version Control Software*
+  - GitHub Desktop/Sourcetree/GitHub CLI (**OPTIONAL**): *Git Desktop Client*
+  - Java 8 JDK: *SDK for Development*
+  - IntelliJL: *Java IDE*
+  - MariaDB & HeidiSQL **OR** MySQL & MySQL Workbench & WAMP/XAMP: *Database Management and Administration*
+
+Supported versions:
+|  | Target | Tested |
+| --- | --- | --- |
+| Java SDK Version | Java 8 Update 231 | Java 8 Update 261 |
+| IDE | IntelliJ | IntelliJ |
+| DB Management System | MariaDB | MySQL 5.7.28 |
+| DB Administration Tool | HeidiSQL | MySQL Workbench 8.0 CE with WAMP 3.2 |  
+
+\**If a tool is not listed in the table, its version doesn't matter.*
 
 ---
 
