@@ -2,7 +2,7 @@
 
 ### Q: What's the difference between [this](https://github.com/SoulGirlJP/AzureV316) and [Azure v329](https://discord.gg/ZbJ6wwH)?
 **A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community). It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
-Note: Azure v329 is being rewritten from scratch (at the time of writing), and is not ready for play. The test server is merely for internal testing.  
+*Note: Azure v329 is being rewritten from scratch (at the time of writing), and is not ready for play. The test server is merely for internal testing.*  
 
 ---
 ### Q: Why is this different from the Azure v316 I see in YouTube videos?
@@ -51,5 +51,5 @@ The link has gone missing at the time of writing. Perhaps it may return at a lat
 
 ---
 ## AOB:
-Kindly forward and unanswered queries to the [issues](https://github.com/SoulGirlJP/AzureV316/issues) page.  
+Kindly forward any unanswered queries to the [issues](https://github.com/SoulGirlJP/AzureV316/issues) page.  
 If you'd like to chat with the developers, you may find us in the [AzureMS Discord](https://discord.gg/ZbJ6wwH)
