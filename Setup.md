@@ -1,25 +1,65 @@
 PLACEHOLDER PAGE
 ---
 
+# Tools Needed: (PLACEHOLDER SECTION)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+---
+
+# Setup Guide
 (please update with screenshots)
 
-1. `Clone` or `Fork` this repository
-2. Setup the DB management system (i.e. MariaDB or MySQL Workbench)
+## 1. **Clone** or **Fork** this repository
+Here are 3 ways you can do this:
+#### GitHub Desktop Route (GUI)  
+  - Make sure you have GitHub Desktop installed
+  - In the toolbar, click `File` -> `Clone repository...`
+    - Alternatively use the keyboard shortcut **Ctrl+Shift+O**
+  - Click on the **URL** tab, and paste in `https://github.com/SoulGirlJP/AzureV316`
+  - Set the **Local path** as the folder where you want the bot source code to be stored
+  - Click **Clone**
+
+#### Sourcetree Route (GUI)  
+  - Make sure you have Sourcetree installed
+  - In the toolbar, click `File` -> `Clone/New...`
+    - Alternatively use the keyboard shortcut **Ctrl+N**
+  - In the **Source Path/URL** field, paste in `https://github.com/SoulGirlJP/AzureV316`
+  - In the **Destination Path** field, select the folder where you want the bot source code to be stored
+  - Click **Clone**
+
+#### Command Line Route
+  - Make sure you have `Git` installed
+    - You can use the following command: `choco install git` if you are using Chocolatey to manage your software
+    - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
+  - Navigate to the folder you want to use
+    - E.g. `cd server_tools/my_bot`
+  - Clone the repository
+    - HTTPS: `git clone https://github.com/SoulGirlJP/AzureV316`
+    - SSH: `git clone git@github.com:SoulGirlJP/AzureV316.git`
+    - GitHub CLI: `gh repo clone SoulGirlJP/AzureV316`
+
+## 2. Setup the DB management system (i.e. MariaDB or MySQL Workbench)
     - By default the username may be set to `root` and the password left empty, with SSL disabled. Port should be set to `3306`.
-3. Setup the DB administrion tool (i.e. HeidiSQL or MySQL Workbench)
+
+## 3. Setup the DB administrion tool (i.e. HeidiSQL or MySQL Workbench)
     - Run either one of the SQL script files found in `AzureV316/sql/`
     - It should create a new schema named `kms_316`.
+
     - Note that this will cause errors if MySQL Workbench is running in safe mode. Follow the error message instructions to disable safe mode.
-4. Turn **off** innodb strict mode.
+## 4. Turn **off** innodb strict mode.
     - This can be achieved by editing the `.ini` file in the install path of the DB management system, and requires a restart
-5. Open the project in IntelliJ (or your IDE of choice), and allow the IDE to finish indexing (if applicable).
-6. Configure project settings. (IntelliJ: File -> Project structure)
+
+## 5. Open the project in IntelliJ (or your IDE of choice), and allow the IDE to finish indexing (if applicable).
+
+## 6. Configure project settings. (IntelliJ: File -> Project structure)
     - Set the project SDK to an appropriate JDK version (see above in tech specs)
     - Ensure that all the required libraries (in `AzureV316/AzureMS/lib/`) are imported.
-7. Ensure that the details in **Step 2** are reflected in the source code.
+
+## 7. Ensure that the details in **Step 2** are reflected in the source code.
     1. Hit `Shift` twice to bring up the search menu.
     2. Select the first option.
     3. Check the username and password strings in `MYSQL.java` are correct.
-8. Navigate to `Azure_316\AzureV316\AzureMS\src\launcher` to reach `Start.java`.
+
+## 8. Navigate to `Azure_316\AzureV316\AzureMS\src\launcher` to reach `Start.java`.
     - Try `Build` and `Run` this file. (HeidiSQL or WAMP should be running in background)
     - Note that the first build/run may take quite a while!
