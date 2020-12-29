@@ -26,8 +26,7 @@
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
-**A:** It used to be linked in the \#server-setup-guide section of the [AzureMS Discord](https://discord.gg/ZbJ6wwH)...  
-The link has gone missing at the time of writing. Perhaps it may return at a later date.  
+**A:** Right [here](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing)!
   
 ---
 ### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
