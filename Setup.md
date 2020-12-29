@@ -10,6 +10,7 @@ Here is a list of tools required for the Azure v316 project.
   - [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) - *SDK for Development*
   - [IntelliJ](https://www.jetbrains.com/idea/download) - *Java IDE*
   - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html) - *Database Management and Administration*
+  - [Azure v316 Client](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing) - *Test Client for Localhost*
 ### Supported versions:
 |  | Target | Tested |
 | --- | --- | --- |
