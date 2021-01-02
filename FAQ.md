@@ -1,7 +1,8 @@
 # Common Questions:
 
 ### Q: What's the difference between [this](https://github.com/SoulGirlJP/AzureV316) and [Azure v329](https://discord.gg/ZbJ6wwH)?
-**A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community). It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
+**A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community).  
+It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
 *Note: Azure v329 is being rewritten from scratch (at the time of writing), and is not ready for play. The test server is merely for internal testing.*  
 
 ---
@@ -14,15 +15,18 @@
 
 ---
 ### Q: Do I need to set the encoding?
-**A:** Yes! Azure v316 uses **Windows-949** instead of Unicode.
+**A:** Yes! Azure v316 (officially) uses **Windows-949** (CP949) instead of Unicode (it's a long story).  
+*Note: CP949 does not support alphabetical sorting*
 
 ---
 ### Q: Can I use Netbeans instead of IntelliJ for IDE?
-**A:** Unfortunately, no. At the time of writing, Netbeans has yet to provide support for Windows-949 encoding support.
+**A:** Yes - set the encoding to extended unix code `eucKR` (also stylised as `EUC-KR`) and you should be good to go.  
+There some differences, but it would work for the most part.
 
 ---
 ### Q: What's the difference between HeidiSQL and MySql Workbench? Which one should I use?
-**A:** It is entirely up to personal preference. There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios) preferring MySQL.
+**A:** It is entirely up to personal preference.  
+There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123) preferring MySQL.
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
@@ -34,7 +38,9 @@
 
 ---
 ### Q: Are there open source projects for Azure Discord Bots as well?
-**A:** As a matter of fact, yes! [Brandon](https://github.com/Bratah123) has made public the (JavaScript) [initial AzureMS bot](https://github.com/Bratah123/MapleDiscBot), and [KOOKIIE ](https://github.com/KOOKIIEStudios) has made a (Python) [API library](https://github.com/TEAM-SPIRIT-Productions/Lazuli) for querying AzureV316-based databases.
+**A:** As a matter of fact, yes!  
+[Brandon](https://github.com/Bratah123) has made public the (JavaScript) [initial AzureMS bot](https://github.com/Bratah123/MapleDiscBot), and [KOOKIIE ](https://github.com/KOOKIIEStudios) has made a (Python) [API library](https://github.com/TEAM-SPIRIT-Productions/Lazuli) for querying AzureV316-based databases.  
+Recently, [Brandon](https://github.com/Bratah123) has also made a plug-and-play (Python) bot called [Lapis](https://github.com/TEAM-SPIRIT-Productions/Lapis). You can check it out for a Discord bot that is very easy to setup and use.
 
 ---
 ### Q: How can I allow other people to connect to the server, if I use this source?
