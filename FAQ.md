@@ -44,7 +44,7 @@ Recently, [Brandon](https://github.com/Bratah123) has also made a plug-and-play 
 
 ---
 ### Q: How can I allow other people to connect to the server, if I use this source?
-**A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you (Alternately, Brandon can help you set up a client that lets others connect to you at a price). This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
+**A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you (Alternately, [Brandon](https://github.com/Bratah123) can help you set up a client that lets others connect to you at a price). This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
 
 ---
 ### Q: How can I add translations for players?
