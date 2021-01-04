@@ -26,7 +26,7 @@ There some differences, but it would work for the most part.
 ---
 ### Q: What's the difference between HeidiSQL and MySql Workbench? Which one should I use?
 **A:** It is entirely up to personal preference.  
-There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123) preferring MySQL.
+There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123)/[Desc](https://github.com/Descended) preferring MySQL.
 
 ---
 ### Q: Where can I download a test client (with localhost) to use for testing?
@@ -44,7 +44,7 @@ Recently, [Brandon](https://github.com/Bratah123) has also made a plug-and-play 
 
 ---
 ### Q: How can I allow other people to connect to the server, if I use this source?
-**A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you (Alternately, [Brandon](https://github.com/Bratah123) can help you set up a client that lets others connect to you at a price). This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
+**A:** If you're asking this question, you probably would need to pay someone who knows how to do it, to do it for you (Alternately, [Brandon](https://github.com/Bratah123)/[Bratah](https://www.bratah.org/) can help you set up a client that lets others connect to you at a price). This open source project is mainly focused on server development; custom launcher and re-directors are beyond the scope of this project.
 
 ---
 ### Q: How can I add translations for players?
