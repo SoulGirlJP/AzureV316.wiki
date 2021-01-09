@@ -1,5 +1,10 @@
 # Common Questions:
 
+### Q: Can I repost the source code elsewhere without credit?
+**A:** No. Open source does not mean that it's in the public domain. We would appreciate if you could keep any forks as public repositories on GitHub. If you *must* VCS it elsewhere, then kindly credit the authors and maintainers.  
+#### This is a reminder that reposting without credits, and/or claiming credit for this repository is intellectual property theft. You would be **STEALING**.
+
+---
 ### Q: What's the difference between [this](https://github.com/SoulGirlJP/AzureV316) and [Azure v329](https://discord.gg/ZbJ6wwH)?
 **A:** This is an open source project for the (continual) development of a KMS v316-based server (by the community).  
 It is based on an early version of the Azure v316 source code. Azure does **not** currently have a hosted version of this source code. This is in contrast with the v329 version, which is currently in closed source development, and has a test server hosted (see \#announcements in the [Azure v329 Discord](https://discord.gg/ZbJ6wwH)).  
