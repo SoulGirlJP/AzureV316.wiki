@@ -42,6 +42,12 @@ There aren't many notable differences aside from the fact that you need to use W
 **A:** Run **TAIGA_redirector** and it should launch the client for you!
   
 ---
+### Q: How do I add new accounts?
+**A:** There are 2 main ways: 1) via SQL 2) Turn on auto-register  
+To turn on auto-register, go to the constants file: `AzureMS/src/constants/ServerConstants.java`  
+Then set `AUTO_REGISTER = true;` on line 149 (as of time of writing)
+  
+---
 ### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
 **A:** KMS clients require the locale to be in Korean. See [here](https://discord.com/channels/608382980183949439/608384884041580589/753463411211239585) for instructions.
 
