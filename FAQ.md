@@ -38,6 +38,10 @@ There aren't many notable differences aside from the fact that you need to use W
 **A:** Right [here](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing)!
   
 ---
+### Q: How do I run the test client?
+**A:** Run **TAIGA_redirector** and it should launch the client for you!
+  
+---
 ### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
 **A:** KMS clients require the locale to be in Korean. See [here](https://discord.com/channels/608382980183949439/608384884041580589/753463411211239585) for instructions.
 
