@@ -34,7 +34,7 @@ Here are 3 ways you can do this:
   - In the toolbar, click `File` -> `Clone repository...`
     - Alternatively use the keyboard shortcut **Ctrl+Shift+O**
   - Click on the **URL** tab, and paste in `https://github.com/SoulGirlJP/AzureV316`
-  - Set the **Local path** as the folder where you want the bot source code to be stored
+  - Set the **Local path** as the folder where you want the source code to be stored
   - Click **Clone**
 
 #### Option 2: Sourcetree Route (GUI)  
@@ -42,7 +42,7 @@ Here are 3 ways you can do this:
   - In the toolbar, click `File` -> `Clone/New...`
     - Alternatively use the keyboard shortcut **Ctrl+N**
   - In the **Source Path/URL** field, paste in `https://github.com/SoulGirlJP/AzureV316`
-  - In the **Destination Path** field, select the folder where you want the bot source code to be stored
+  - In the **Destination Path** field, select the folder where you want the source code to be stored
   - Click **Clone**
 
 #### Option 3: Command Line Route
@@ -50,7 +50,7 @@ Here are 3 ways you can do this:
     - You can use the following command: `choco install git` if you are using Chocolatey to manage your software
     - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
   - Navigate to the folder you want to use
-    - E.g. `cd server_tools/my_bot`
+    - E.g. `cd server_tools/azure`
   - Clone the repository
     - HTTPS: `git clone https://github.com/SoulGirlJP/AzureV316`
     - SSH: `git clone git@github.com:SoulGirlJP/AzureV316.git`
