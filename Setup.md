@@ -32,17 +32,21 @@ Here are 3 ways you can do this:
 #### Option 1: GitHub Desktop Route (GUI)  
   - Make sure you have GitHub Desktop installed
   - In the toolbar, click `File` -> `Clone repository...`
-    - Alternatively use the keyboard shortcut **Ctrl+Shift+O**
+    - Alternatively use the keyboard shortcut **Ctrl+Shift+O**  
+![](https://i.imgur.com/V2pdVgn.png)
   - Click on the **URL** tab, and paste in `https://github.com/SoulGirlJP/AzureV316`
-  - Set the **Local path** as the folder where you want the source code to be stored
+  - Set the **Local path** as the folder where you want the source code to be stored  
+![](https://i.imgur.com/s3gho2c.png)
   - Click **Clone**
 
 #### Option 2: Sourcetree Route (GUI)  
   - Make sure you have Sourcetree installed
   - In the toolbar, click `File` -> `Clone/New...`
-    - Alternatively use the keyboard shortcut **Ctrl+N**
+    - Alternatively use the keyboard shortcut **Ctrl+N**  
+![](https://i.imgur.com/4mPrguo.png)
   - In the **Source Path/URL** field, paste in `https://github.com/SoulGirlJP/AzureV316`
-  - In the **Destination Path** field, select the folder where you want the source code to be stored
+  - In the **Destination Path** field, select the folder where you want the source code to be stored  
+![](https://i.imgur.com/wfRvTSc.png)
   - Click **Clone**
 
 #### Option 3: Command Line Route
@@ -59,14 +63,17 @@ Here are 3 ways you can do this:
 ## 2. Setup the DB management system
 *Either **MariaDB** or **MySQL Workbench***
   - By default the username may be set to `root` and the password left empty, with SSL disabled. Port should be set to `3306`.
+  - Note: Encoding is eucKR (not UTF-8), if you need to know
+  - For MySQL Workbench, see [Steps 1-4 in here](https://github.com/SoulGirlJP/AzureV316/wiki/MySQL-WorkBench-Setup) for more details
 
 ## 3. Setup the DB administrion tool 
 *Either **HeidiSQL** or **MySQL Workbench***
   - Run either one of the SQL script files found in `AzureV316/sql/`
   - It should create a new schema named `kms_316`.
   - Note: this will cause errors if MySQL Workbench is running in *safe mode*. Follow the error message instructions to disable safe mode.
+  - For MySQL Workbench, see [Steps 5-6 in here](https://github.com/SoulGirlJP/AzureV316/wiki/MySQL-WorkBench-Setup) for more details
 
-## 4. Turn **off** innodb *strict mode*
+## 4. Turn **off** innodb *strict mode* - *MariaDB*
   - This can be achieved by editing the `.ini` file in the install path of the DB management system, and requires a restart
 
 ## 5. Open the project in IntelliJ
