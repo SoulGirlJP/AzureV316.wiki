@@ -25,7 +25,6 @@ Here is a list of tools required for the Azure v316 project.
 ---
 
 # Setup Guide
-(TODO: please add screenshots where possible)
 
 ## 1. **Clone** or **Fork** this repository
 Here are 3 ways you can do this:
