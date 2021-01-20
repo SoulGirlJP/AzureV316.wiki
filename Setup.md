@@ -83,11 +83,16 @@ Here are 3 ways you can do this:
 *IntelliJ: File -> Project structure*  
   - Set the project SDK to an appropriate JDK version (see above in tech specs)
   - Ensure that all the required libraries (in `AzureV316/AzureMS/lib/`) are imported.
+  - See [here](https://github.com/SoulGirlJP/AzureV316/wiki/IntelliJ-Project-Structure) for references
 
 ## 7. Ensure that the details in **Step 2** are reflected in the source code
-  1. Hit `Shift` twice to bring up the search menu.
-  2. Select the first option.
+  1. Hit `Shift` twice to bring up the search menu, and search for *mysql*.
+  2. Select the first option.  
+![](https://i.imgur.com/PYLNWwn.png)
   3. Check the username and password strings in `MYSQL.java` are correct.
+    - Have it match your DB settings from earlier!
+    - This screenshot uses defaults - *unsafe*
+![](https://i.imgur.com/ahGLajL.png)
 
 ## 8. Compile and Run
 *Navigate to `Azure_316\AzureV316\AzureMS\src\launcher` to reach `Start.java`*  
