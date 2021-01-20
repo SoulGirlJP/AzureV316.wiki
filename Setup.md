@@ -90,11 +90,14 @@ Here are 3 ways you can do this:
   2. Select the first option.  
 ![](https://i.imgur.com/PYLNWwn.png)
   3. Check the username and password strings in `MYSQL.java` are correct.
-    - Have it match your DB settings from earlier!
-    - This screenshot uses defaults - *unsafe*
+      - Have it match your DB settings from earlier!
+      - This reference screenshot uses defaults
 ![](https://i.imgur.com/ahGLajL.png)
 
 ## 8. Compile and Run
 *Navigate to `Azure_316\AzureV316\AzureMS\src\launcher` to reach `Start.java`*  
-  - Try `Build` and `Run` this file. (HeidiSQL or WAMP should be running in background)
+  - Try `Build` and `Run` this file. (HeidiSQL or WAMP should be running in background)  
+![](https://i.imgur.com/04SelHv.png)
   - Note that the first build/run may take quite a while!
+  - For subsequent runs, you may use the top right corner to run  
+![](https://i.imgur.com/hgGgt4f.png)
