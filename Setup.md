@@ -4,12 +4,15 @@ Here is a list of tools required for the Azure v316 project.
 *You may need to download them if you don't already have them installed*
 
   - Git - *Version Control Software*
+    - ***For advanced users***
     - You can use the following command: `choco install git` if you are using [Chocolatey](https://chocolatey.org/install) to manage your software
     - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
   - [GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/installing-github-desktop)/[Sourcetree](https://www.sourcetreeapp.com/)/[GitHub CLI](https://github.com/cli/cli) (**OPTIONAL**) - *Git Desktop Client*
+    - ***Beginner-friendly option***
   - [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) - *SDK for Development*
   - [IntelliJ](https://www.jetbrains.com/idea/download) - *Java IDE*
-  - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html) - *Database Management and Administration*
+  - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) - *Database Management and Administration*
+    - **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html)
   - [Azure v316 Server Source Code](https://github.com/SoulGirlJP/AzureV316) - *See Setup Guide below for instructions*
   - [Azure v316 Client](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing) - *Test Client for Localhost*
 ### Supported versions:
