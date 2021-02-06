@@ -34,6 +34,10 @@ There some differences, but it would work for the most part.
 There aren't many notable differences aside from the fact that you need to use WAMP/XAMP if you're going for the MySQL route, since MySQL Workbench doesn't host the DB, unlike HeidiSQL. The usage of either is split in the staff as well: for instance, [Dipi](https://github.com/Lior-Dahapour) preferring Heidi and [KOOKIIE](https://github.com/KOOKIIEStudios)/[Brandon](https://github.com/Bratah123)/[Desc](https://github.com/Descended) preferring MySQL.
 
 ---
+### Q: There are two SQL scripts in `AzureV316/sql/`. Which one should I use?
+**A:** Unless you're absolutely sure you know what you are doing, please use `AzureSQLWithData.sql`!
+
+---
 ### Q: Where can I download a test client (with localhost) to use for testing?
 **A:** Right [here](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing)!
   
@@ -42,10 +46,15 @@ There aren't many notable differences aside from the fact that you need to use W
 **A:** Run **TAIGA_redirector** and it should launch the client for you!
   
 ---
+### Q: Are there any stock accounts provided?
+**A:** If you ran `AzureSQLWithData.sql` (as instructed earlier), there should be a stock account provided:  
+![](https://i.imgur.com/tvpbNyX.png)
+
+---
 ### Q: How do I add new accounts?
 **A:** There are 2 main ways: 1) via SQL 2) Turn on auto-register  
-To turn on auto-register, go to the constants file: `AzureMS/src/constants/ServerConstants.java`  
-Then set `AUTO_REGISTER = true;` on line 149 (as of time of writing)
+  - Note: SQL route is only for those who know what they're doing - as such, instructions are not provided.  
+  - To turn on auto-register, go to the constants file: `AzureMS/src/constants/ServerConstants.java`, then set `AUTO_REGISTER = true;` on line 149 (as of time of writing)
   
 ---
 ### Q: Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?
