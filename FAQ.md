@@ -1,23 +1,26 @@
 # Table of Contents:
-Catergory | Question
---- | ---
-General | [Can I repost the source code elsewhere without credit?]()
-| | [What's the difference between this and Azure v329?]()
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | 
-| | | | 
+**Catergory** | **Question**
+:--- | :---
+**General** | [Can I repost the source code elsewhere without credit?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-can-i-repost-the-source-code-elsewhere-without-credit)
+| | [What's the difference between this and Azure v329?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-whats-the-difference-between-this-and-azure-v329)
+| | [Why is this different from the Azure v316 I see in YouTube videos?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-why-is-this-different-from-the-azure-v316-i-see-in-youtube-videos)
+**Software Tools** | [Which Java JDK version should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-which-java-jdk-version-should-i-use)
+| | [Do I need to set the encoding?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-do-i-need-to-set-the-encoding)
+| | [Can I use Netbeans instead of IntelliJ for IDE?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-can-i-use-netbeans-instead-of-intellij-for-ide)
+| | [What's the difference between HeidiSQL and MySql Workbench? Which one should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-whats-the-difference-between-heidisql-and-mysql-workbench-which-one-should-i-use)
+**Set-up** | [There are two SQL scripts in AzureV316/sql/. Which one should I use?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-there-are-two-sql-scripts-in-azurev316sql-which-one-should-i-use)
+| | [Where can I download a test client (with localhost) to use for testing?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-where-can-i-download-a-test-client-with-localhost-to-use-for-testing)
+**Testing** | [How do I run the test client?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-do-i-run-the-test-client)
+| | [Are there any stock accounts provided?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-any-stock-accounts-provided)
+| | [How do I add new accounts?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-do-i-add-new-accounts)
+| | [Why do I get a pop-up telling me "This client can be executed only in Korean code-page", when I try to run the client?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-why-do-i-get-a-pop-up-telling-me-this-client-can-be-executed-only-in-korean-code-page-when-i-try-to-run-the-client)
+**Miscellaneous** | [Are there open source projects for Azure Discord Bots as well?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-are-there-open-source-projects-for-azure-discord-bots-as-well)
+| | [How can I allow other people to connect to the server, if I use this source?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-allow-other-people-to-connect-to-the-server-if-i-use-this-source)
+| | [How can I add translations for players?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-add-translations-for-players)
+| | [How can I enable multi-clienting?](https://github.com/SoulGirlJP/AzureV316/wiki/FAQ#q-how-can-i-enable-multi-clienting)
 
+
+# Questions:
 
 ### Q: Can I repost the source code elsewhere without credit?
 **A:** No. Open source does not mean that it's in the public domain. We would appreciate if you could keep any forks as public repositories on GitHub. If you *must* VCS it elsewhere, then kindly credit the authors and maintainers.  
