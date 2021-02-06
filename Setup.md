@@ -64,22 +64,25 @@ Here are 3 ways you can do this:
 
 ## 2. Setup the DB management system
 *Either **MariaDB** or **MySQL Workbench***
+  - Add a new connection (see last point for example)
   - By default the username may be set to `root` and the password left empty, with SSL disabled. Port should be set to `3306`.
   - Note: Encoding is eucKR (not UTF-8), if you need to know
   - For MySQL Workbench, see [Steps 1-4 in here](https://github.com/SoulGirlJP/AzureV316/wiki/MySQL-WorkBench-Setup) for more details
 
-## 3. Setup the DB administrion tool 
+## 3. Setup the DB administration tool 
 *Either **HeidiSQL** or **MySQL Workbench***
   - Run either one of the SQL script files found in `AzureV316/sql/`
   - It should create a new schema named `kms_316`.
   - Note: this will cause errors if MySQL Workbench is running in *safe mode*. Follow the error message instructions to disable safe mode.
   - For MySQL Workbench, see [Steps 5-6 in here](https://github.com/SoulGirlJP/AzureV316/wiki/MySQL-WorkBench-Setup) for more details
 
-## 4. Turn **off** innodb *strict mode* - *MariaDB*
+## 4. Turn **off** innodb *strict mode* - *MariaDB only*
   - This can be achieved by editing the `.ini` file in the install path of the DB management system, and requires a restart
 
 ## 5. Open the project in IntelliJ
-  - Remember to allow the IDE to finish indexing.
+  - When the project is first opened, the IDE will automatically start indexing all the files
+  - Remember to allow the IDE to finish indexing
+  - See [here](https://github.com/SoulGirlJP/AzureV316/wiki/Importing-A-Project-Into-IntelliJ) if you have difficulty doing so
 
 ## 6. Configure project settings 
 *IntelliJ: File -> Project structure*  
