@@ -63,7 +63,7 @@ Here are 3 ways you can do this:
     - GitHub CLI: `gh repo clone SoulGirlJP/AzureV316`
 
 ## 2. Setup the DB management system
-*Either **MariaDB** or **MySQL Workbench***
+*Either **HeidiSQL** or **MySQL Workbench***
   - Add a new connection (see last point for example)
   - By default the username may be set to `root` and the password left empty, with SSL disabled. Port should be set to `3306`.
   - Note: Encoding is eucKR (not UTF-8), if you need to know
