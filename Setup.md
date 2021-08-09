@@ -14,7 +14,7 @@ Here is a list of tools required for the Azure v316 project.
   - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) - *Database Management and Administration*
     - **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html)
   - [Azure v316 Server Source Code](https://github.com/SoulGirlJP/AzureV316) - *See Setup Guide below for instructions*
-  - [Azure v316 Client](https://drive.google.com/file/d/1ThHrFUrFfJnTdxKwE_2IRY866ijzt8gy/view?usp=sharing) - *Test Client for Localhost*
+  - [Azure v316 Client](https://drive.google.com/file/d/1AJswzXn8l0vgDszic6abICxK-htjQdlY/view?usp=sharing) - *Test Client for Localhost*
 ### Supported versions:
 |  | Target | Tested |
 | --- | --- | --- |
