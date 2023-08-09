@@ -18,7 +18,7 @@ Here is a list of tools required for the Azure v316 project.
 ### Supported versions:
 |  | Target | Tested |
 | --- | --- | --- |
-| Java SDK Version | Java 8 Update 231 | Java 8 Update 261 | Java 20.0.0.2
+| Java SDK Version | Java 8 Update 231 | Java 20 | 
 | IDE | IntelliJ | IntelliJ |
 | DB Management System | MariaDB | MySQL 5.7.28 |
 | DB Administration Tool | HeidiSQL | MySQL Workbench 8.0 CE with WAMP 3.2 |  
