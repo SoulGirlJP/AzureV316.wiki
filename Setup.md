@@ -9,7 +9,7 @@ Here is a list of tools required for the Azure v316 project.
     - Otherwise, install using the instructions from the [Git Website](https://git-scm.com/)
   - [GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/installing-github-desktop)/[Sourcetree](https://www.sourcetreeapp.com/)/[GitHub CLI](https://github.com/cli/cli) (**OPTIONAL**) - *Git Desktop Client*
     - ***Beginner-friendly option***
-  - [Java 8 JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html) - *SDK for Development*
+  - [Java 20 JDK](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) - *SDK for Development*
   - [IntelliJ](https://www.jetbrains.com/idea/download) - *Java IDE*
   - [MariaDB](https://mariadb.org/download/) & [HeidiSQL](https://www.heidisql.com/download.php) - *Database Management and Administration*
     - **OR** [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) & [WAMP](https://www.wampserver.com/en/)/[XAMP](https://www.apachefriends.org/download.html)
@@ -18,7 +18,7 @@ Here is a list of tools required for the Azure v316 project.
 ### Supported versions:
 |  | Target | Tested |
 | --- | --- | --- |
-| Java SDK Version | Java 8 Update 231 | Java 8 Update 261 |
+| Java SDK Version | Java 8 Update 231 | Java 8 Update 261 | Java 20.0.0.2
 | IDE | IntelliJ | IntelliJ |
 | DB Management System | MariaDB | MySQL 5.7.28 |
 | DB Administration Tool | HeidiSQL | MySQL Workbench 8.0 CE with WAMP 3.2 |  
